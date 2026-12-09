@@ -1,6 +1,6 @@
 {
-  "name": "azuyalabs/yasumi",
-  "description": "The easy PHP Library for calculating holidays",
+  "name": "fluffydiscord/yasumi",
+  "description": "The easy PHP Library for calculating holidays (azuyalabs/yasumi with PHP 8.1 support)",
   "license": "MIT",
   "type": "library",
   "keywords": [
@@ -25,8 +25,8 @@
   ],
   "homepage": "https://www.yasumi.dev",
   "support": {
-    "issues": "https://github.com/azuyalabs/yasumi/issues",
-    "source": "https://github.com/azuyalabs/yasumi",
+    "issues": "https://github.com/FluffyDiscord/yasumi/issues",
+    "source": "https://github.com/FluffyDiscord/yasumi",
     "docs": "https://www.yasumi.dev"
   },
   "funding": [
@@ -38,6 +38,9 @@
   "require": {
     "php": ">=8.1",
     "ext-json": "*"
+  },
+  "replace": {
+    "azuyalabs/yasumi": "self.version"
   },
   "require-dev": {
     "ext-intl": "*",

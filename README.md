@@ -1,11 +1,10 @@
-[![GitHub Release](https://img.shields.io/github/release/azuyalabs/yasumi.svg?style=flat-square)](https://github.com/azuyalabs/yasumi/releases)
-[![Total Downloads](https://img.shields.io/packagist/dt/azuyalabs/yasumi.svg?style=flat-square)](https://packagist.org/packages/azuyalabs/yasumi)
-![Coding Standard](https://img.shields.io/github/actions/workflow/status/azuyalabs/yasumi/coding-standard.yml?label=Coding%20Standard&style=flat-square)
-![Static analysis](https://img.shields.io/github/actions/workflow/status/azuyalabs/yasumi/static-analysis.yml?label=Static%20analysis&style=flat-square)
-![Testing](https://img.shields.io/github/actions/workflow/status/azuyalabs/yasumi/testing.yml?label=Testing&style=flat-square)
+[![GitHub Release](https://img.shields.io/github/release/FluffyDiscord/yasumi.svg?style=flat-square)](https://github.com/FluffyDiscord/yasumi/releases)
+[![Total Downloads](https://img.shields.io/packagist/dt/fluffydiscord/yasumi.svg?style=flat-square)](https://packagist.org/packages/fluffydiscord/yasumi)
 [![Software License](https://img.shields.io/badge/license-MIT-brightgreen.svg?style=flat-square)](LICENSE)
 
 ![Logo](https://www.yasumi.dev/assets/img/yasumi_logo.svg)
+
+[azuyalabs/yasumi](https://github.com/azuyalabs/yasumi) for PHP 8.1. Same code and holiday data as upstream; only the PHP floor is lower. It replaces `azuyalabs/yasumi`, so packages that require upstream get this one.
 
 ## Introduction
 
@@ -30,7 +29,7 @@ the [SECURITY.md](SECURITY.md) file.
 Install Yasumi using [Composer](https://getcomposer.org):
 
 ```shell
-composer require azuyalabs/yasumi
+composer require fluffydiscord/yasumi
 ```
 
 ## Quick Start
