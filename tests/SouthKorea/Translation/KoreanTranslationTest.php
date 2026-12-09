@@ -47,7 +47,7 @@ class KoreanTranslationTest extends SouthKoreaBaseTestCase
         $translations[self::HOLIDAY]['ko'] = '광복절';
 
         $translation = new KoreanTranslation($year, $translations);
-        $this->assertArrayIsIdenticalToArrayOnlyConsideringListOfKeys($translations[self::HOLIDAY], $translation->getTranslations(self::HOLIDAY), ['en']);
+        $this->assertSame($translations[self::HOLIDAY]['en'], $translation->getTranslations(self::HOLIDAY)['en']);
 
         $this->assertSame('Liberation Day', $translation->getTranslations(self::HOLIDAY)['en']);
         $this->assertSame('광복절', $translation->getTranslations(self::HOLIDAY)['ko']);
@@ -68,10 +68,10 @@ class KoreanTranslationTest extends SouthKoreaBaseTestCase
         $translation->addTranslation(self::HOLIDAY, '광복절', 'ko');
 
         $this->assertNotEmpty($translation->getTranslations(self::HOLIDAY));
-        $this->assertArrayIsIdenticalToArrayOnlyConsideringListOfKeys([
+        $this->assertSame([
             'en' => 'Liberation Day',
             'ko' => '광복절',
-        ], $translation->getTranslations(self::HOLIDAY), ['en', 'ko']);
+        ], $translation->getTranslations(self::HOLIDAY));
     }
 
     public static function YearsDataProvider(): \Generator
